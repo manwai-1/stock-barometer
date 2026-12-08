@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T02:58:42.470811+00:00",
+  "lastUpdated": "2026-12-08T07:11:47.462663+00:00",
   "circuitBreaker": false,
   "metrics": [
     {
@@ -14,9 +14,9 @@
         5.91,
         5.86,
         5.91,
-        5.86,
-        5.81,
         5.85,
+        5.81,
+        5.86,
         5.96,
         5.98,
         5.91,
@@ -37,19 +37,18 @@
         5.78,
         5.82,
         5.82,
-        5.83,
+        5.84,
         5.77
       ],
       "isFallback": false
     },
     {
       "id": "tips_10y",
-      "value": "2.95%",
+      "value": "2.90%",
       "subValue": null,
       "status": "RED",
       "percentile": 5,
       "sparkline": [
-        2.76,
         2.64,
         2.66,
         2.66,
@@ -78,18 +77,18 @@
         2.78,
         2.88,
         2.91,
-        2.95
+        2.95,
+        2.9
       ],
       "isFallback": false
     },
     {
       "id": "hy_spread",
-      "value": "348 bps",
+      "value": "355 bps",
       "subValue": null,
       "status": "YELLOW",
-      "percentile": 29,
+      "percentile": 31,
       "sparkline": [
-        338,
         330,
         318,
         314,
@@ -118,61 +117,61 @@
         360,
         351,
         348,
-        348
+        348,
+        355
       ],
       "isFallback": false
     },
     {
       "id": "erp",
-      "value": "-0.56%",
+      "value": "-0.44%",
       "subValue": {
-        "zh": "PE: 22.1x (上限: 15.2x)",
-        "en": "PE: 22.1x (Cap: 15.2x)"
+        "zh": "PE: 21.9x (上限: 15.4x)",
+        "en": "PE: 21.9x (Cap: 15.4x)"
       },
       "status": "RED",
-      "percentile": 10,
+      "percentile": 14,
       "sparkline": [
-        -0.61,
-        -0.44,
-        -0.48,
-        -0.48,
-        -0.47,
-        -0.53,
-        -0.46,
-        -0.42,
         -0.39,
         -0.43,
-        -0.38,
-        -0.32,
-        -0.34,
-        -0.36,
-        -0.46,
-        -0.58,
-        -0.63,
-        -0.6,
-        -0.58,
-        -0.55,
-        -0.52,
-        -0.4,
-        -0.4,
-        -0.39,
-        -0.33,
+        -0.43,
         -0.42,
+        -0.48,
         -0.41,
-        -0.54,
+        -0.37,
+        -0.34,
+        -0.38,
+        -0.33,
+        -0.27,
+        -0.29,
+        -0.31,
+        -0.41,
+        -0.53,
+        -0.58,
         -0.55,
-        -0.56
+        -0.53,
+        -0.5,
+        -0.47,
+        -0.35,
+        -0.35,
+        -0.34,
+        -0.28,
+        -0.37,
+        -0.36,
+        -0.49,
+        -0.5,
+        -0.51,
+        -0.44
       ],
       "isFallback": false
     },
     {
       "id": "rsp_spy",
-      "value": "0.3019",
+      "value": "0.302",
       "subValue": null,
       "status": "GREEN",
       "percentile": 69,
       "sparkline": [
-        0.2849,
         0.2839,
         0.2826,
         0.2815,
@@ -201,7 +200,8 @@
         0.2958,
         0.2972,
         0.2975,
-        0.3019
+        0.3019,
+        0.302
       ],
       "isFallback": false
     },
@@ -215,7 +215,6 @@
       "status": "GREEN",
       "percentile": 66,
       "sparkline": [
-        80.0,
         80.0,
         80.0,
         80.0,
@@ -244,18 +243,18 @@
         80.0,
         80.0,
         73.3,
+        66.7,
         66.7
       ],
       "isFallback": false
     },
     {
       "id": "smh_spy",
-      "value": "0.605",
+      "value": "0.587",
       "subValue": null,
       "status": "GREEN",
       "percentile": 90,
       "sparkline": [
-        0.694,
         0.708,
         0.725,
         0.735,
@@ -284,21 +283,21 @@
         0.632,
         0.616,
         0.635,
-        0.605
+        0.605,
+        0.587
       ],
       "isFallback": false
     },
     {
       "id": "xly_xlp",
-      "value": "-1.6%",
+      "value": "-3.4%",
       "subValue": {
         "zh": "偏離 50MA 中樞",
         "en": "Bias vs 50D SMA"
       },
       "status": "RED",
-      "percentile": 37,
+      "percentile": 21,
       "sparkline": [
-        -4.91,
         -3.49,
         -1.49,
         -1.19,
@@ -327,18 +326,18 @@
         1.78,
         0.52,
         0.03,
-        -1.55
+        -1.55,
+        -3.41
       ],
       "isFallback": false
     },
     {
       "id": "copper_gold",
-      "value": "96.7",
+      "value": "95.5",
       "subValue": null,
       "status": "YELLOW",
-      "percentile": 23,
+      "percentile": 21,
       "sparkline": [
-        106.5,
         107.1,
         107.6,
         108.0,
@@ -367,18 +366,18 @@
         100.3,
         100.3,
         98.5,
-        96.7
+        96.7,
+        95.5
       ],
       "isFallback": false
     },
     {
       "id": "vix_structure",
-      "value": "0.961",
+      "value": "0.977",
       "subValue": null,
       "status": "YELLOW",
-      "percentile": 47,
+      "percentile": 43,
       "sparkline": [
-        0.898,
         0.879,
         0.864,
         0.895,
@@ -407,18 +406,18 @@
         0.927,
         0.908,
         0.909,
-        0.961
+        0.961,
+        0.977
       ],
       "isFallback": false
     },
     {
       "id": "move_index",
-      "value": "90.43",
+      "value": "94.25",
       "subValue": null,
       "status": "GREEN",
-      "percentile": 61,
+      "percentile": 57,
       "sparkline": [
-        106.84,
         103.31,
         102.19,
         97.87,
@@ -447,7 +446,8 @@
         90.55,
         89.43,
         92.72,
-        90.43
+        90.43,
+        94.25
       ],
       "isFallback": false
     },
