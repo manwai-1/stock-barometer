@@ -1,55 +1,54 @@
 {
-  "lastUpdated": "2026-12-17T01:51:40.803500+00:00",
+  "lastUpdated": "2026-12-18T00:52:55.696465+00:00",
   "circuitBreaker": false,
   "metrics": [
     {
       "id": "net_liquidity",
-      "value": "5.87T",
+      "value": "5.88T",
       "subValue": null,
       "status": "YELLOW",
-      "percentile": 54,
+      "percentile": 55,
       "sparkline": [
-        5.96,
-        5.91,
+        5.92,
         5.87,
-        5.91,
-        5.86,
-        5.82,
-        5.86,
-        5.97,
+        5.92,
+        5.87,
+        5.83,
+        5.87,
+        5.98,
         5.99,
-        5.91,
-        5.83,
+        5.92,
         5.84,
+        5.84,
+        5.79,
+        5.8,
+        5.8,
         5.78,
-        5.79,
-        5.79,
-        5.77,
-        5.86,
+        5.87,
         5.87,
         5.77,
-        5.79,
-        5.86,
-        5.86,
-        5.79,
-        5.74,
+        5.8,
+        5.87,
+        5.87,
+        5.8,
+        5.75,
         5.79,
         5.83,
         5.83,
-        5.84,
-        5.78,
-        5.87
+        5.85,
+        5.79,
+        5.87,
+        5.88
       ],
       "isFallback": false
     },
     {
       "id": "tips_10y",
-      "value": "2.77%",
+      "value": "2.81%",
       "subValue": null,
       "status": "RED",
-      "percentile": 7,
+      "percentile": 6,
       "sparkline": [
-        2.62,
         2.65,
         2.64,
         2.6,
@@ -78,18 +77,18 @@
         2.8,
         2.79,
         2.78,
-        2.77
+        2.77,
+        2.81
       ],
       "isFallback": false
     },
     {
       "id": "hy_spread",
-      "value": "391 bps",
+      "value": "389 bps",
       "subValue": null,
       "status": "YELLOW",
       "percentile": 43,
       "sparkline": [
-        332,
         348,
         342,
         334,
@@ -118,62 +117,61 @@
         376,
         380,
         385,
-        391
+        391,
+        389
       ],
       "isFallback": false
     },
     {
       "id": "erp",
-      "value": "-0.10%",
+      "value": "-0.31%",
       "subValue": {
-        "zh": "PE: 21.1x (上限: 15.8x)",
-        "en": "PE: 21.1x (Cap: 15.8x)"
+        "zh": "PE: 21.8x (上限: 15.6x)",
+        "en": "PE: 21.8x (Cap: 15.6x)"
       },
       "status": "RED",
-      "percentile": 22,
+      "percentile": 17,
       "sparkline": [
-        -0.17,
-        -0.21,
-        -0.16,
-        -0.1,
-        -0.12,
-        -0.14,
-        -0.24,
         -0.36,
-        -0.41,
-        -0.38,
-        -0.36,
+        -0.31,
+        -0.25,
+        -0.27,
+        -0.29,
+        -0.39,
+        -0.51,
+        -0.56,
+        -0.53,
+        -0.51,
+        -0.48,
+        -0.45,
         -0.33,
-        -0.3,
-        -0.18,
-        -0.18,
-        -0.17,
-        -0.11,
-        -0.2,
-        -0.19,
+        -0.33,
         -0.32,
+        -0.26,
+        -0.35,
+        -0.34,
+        -0.47,
+        -0.48,
+        -0.49,
+        -0.42,
+        -0.42,
+        -0.42,
         -0.33,
         -0.34,
+        -0.29,
         -0.27,
-        -0.27,
-        -0.27,
-        -0.18,
-        -0.19,
-        -0.14,
-        -0.12,
-        -0.1
+        -0.25,
+        -0.31
       ],
       "isFallback": false
     },
     {
       "id": "rsp_spy",
-      "value": "0.3013",
+      "value": "0.2956",
       "subValue": null,
       "status": "GREEN",
-      "percentile": 68,
+      "percentile": 59,
       "sparkline": [
-        0.2907,
-        0.2912,
         0.2959,
         0.2938,
         0.2935,
@@ -201,21 +199,22 @@
         0.3017,
         0.3005,
         0.3014,
-        0.3013
+        0.3013,
+        0.3002,
+        0.2956
       ],
       "isFallback": false
     },
     {
       "id": "sp100_200ma",
-      "value": "0.0%",
+      "value": "53.3%",
       "subValue": {
         "zh": "核心權值樣本庫",
         "en": "Mega-Cap Universe"
       },
-      "status": "RED",
-      "percentile": 0,
+      "status": "YELLOW",
+      "percentile": 53,
       "sparkline": [
-        80.0,
         73.3,
         73.3,
         80.0,
@@ -244,19 +243,18 @@
         53.3,
         53.3,
         53.3,
-        0.0
+        53.3,
+        53.3
       ],
       "isFallback": false
     },
     {
       "id": "smh_spy",
-      "value": "0.595",
+      "value": "0.651",
       "subValue": null,
       "status": "GREEN",
       "percentile": 90,
       "sparkline": [
-        0.687,
-        0.658,
         0.611,
         0.631,
         0.648,
@@ -284,22 +282,22 @@
         0.588,
         0.605,
         0.595,
-        0.595
+        0.595,
+        0.621,
+        0.651
       ],
       "isFallback": false
     },
     {
       "id": "xly_xlp",
-      "value": "-1.0%",
+      "value": "+0.5%",
       "subValue": {
         "zh": "偏離 50MA 中樞",
         "en": "Bias vs 50D SMA"
       },
       "status": "YELLOW",
-      "percentile": 41,
+      "percentile": 54,
       "sparkline": [
-        -1.48,
-        -0.56,
         -3.55,
         -2.25,
         -0.23,
@@ -327,19 +325,19 @@
         -2.92,
         -1.36,
         -0.86,
-        -1.0
+        -1.0,
+        -0.97,
+        0.54
       ],
       "isFallback": false
     },
     {
       "id": "copper_gold",
-      "value": "92.9",
+      "value": "96.2",
       "subValue": null,
-      "status": "RED",
-      "percentile": 15,
+      "status": "YELLOW",
+      "percentile": 22,
       "sparkline": [
-        107.2,
-        103.6,
         99.5,
         101.1,
         101.3,
@@ -367,18 +365,19 @@
         96.8,
         95.3,
         93.8,
-        92.9
+        92.9,
+        94.5,
+        96.2
       ],
       "isFallback": false
     },
     {
       "id": "vix_structure",
-      "value": "0.97",
+      "value": "0.926",
       "subValue": null,
       "status": "YELLOW",
-      "percentile": 45,
+      "percentile": 55,
       "sparkline": [
-        1.499,
         1.004,
         0.81,
         0.933,
@@ -407,18 +406,18 @@
         0.96,
         0.982,
         0.983,
-        0.97
+        0.97,
+        0.926
       ],
       "isFallback": false
     },
     {
       "id": "move_index",
-      "value": "86.56",
+      "value": "87.84",
       "subValue": null,
       "status": "GREEN",
-      "percentile": 66,
+      "percentile": 65,
       "sparkline": [
-        99.97,
         93.88,
         97.92,
         92.77,
@@ -447,7 +446,8 @@
         87.59,
         92.36,
         92.6,
-        86.56
+        86.56,
+        87.84
       ],
       "isFallback": false
     },
