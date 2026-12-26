@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T01:30:50.477429+00:00",
+  "lastUpdated": "2026-12-26T01:27:57.610935+00:00",
   "circuitBreaker": false,
   "metrics": [
     {
@@ -167,12 +167,11 @@
     },
     {
       "id": "rsp_spy",
-      "value": "0.2942",
+      "value": "0.2943",
       "subValue": null,
       "status": "GREEN",
       "percentile": 57,
       "sparkline": [
-        0.2929,
         0.2914,
         0.293,
         0.2957,
@@ -201,19 +200,20 @@
         0.2945,
         0.2936,
         0.2944,
-        0.2942
+        0.2942,
+        0.2943
       ],
       "isFallback": false
     },
     {
       "id": "sp100_200ma",
-      "value": "0.0%",
+      "value": "73.3%",
       "subValue": {
         "zh": "核心權值樣本庫",
         "en": "Mega-Cap Universe"
       },
-      "status": "RED",
-      "percentile": 0,
+      "status": "GREEN",
+      "percentile": 73,
       "sparkline": [
         80.0,
         86.7,
@@ -244,18 +244,17 @@
         66.7,
         73.3,
         73.3,
-        0.0
+        73.3
       ],
       "isFallback": false
     },
     {
       "id": "smh_spy",
-      "value": "0.615",
+      "value": "0.606",
       "subValue": null,
       "status": "GREEN",
       "percentile": 90,
       "sparkline": [
-        0.668,
         0.663,
         0.646,
         0.625,
@@ -284,21 +283,21 @@
         0.645,
         0.637,
         0.609,
-        0.615
+        0.615,
+        0.606
       ],
       "isFallback": false
     },
     {
       "id": "xly_xlp",
-      "value": "+2.0%",
+      "value": "+1.8%",
       "subValue": {
         "zh": "偏離 50MA 中樞",
         "en": "Bias vs 50D SMA"
       },
       "status": "GREEN",
-      "percentile": 67,
+      "percentile": 64,
       "sparkline": [
-        -0.74,
         -0.71,
         -2.39,
         -4.01,
@@ -327,7 +326,8 @@
         1.29,
         2.59,
         2.24,
-        2.04
+        2.04,
+        1.79
       ],
       "isFallback": false
     },
@@ -338,7 +338,6 @@
       "status": "YELLOW",
       "percentile": 27,
       "sparkline": [
-        103.3,
         104.9,
         102.8,
         102.1,
@@ -367,6 +366,7 @@
         96.9,
         98.5,
         98.7,
+        98.5,
         98.5
       ],
       "isFallback": false
